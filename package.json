@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "programacion_iii_valdivieso_kevin_patricio",
   "version": "1.0.0",
   "description": "",
@@ -11,5 +12,9 @@
   "license": "ISC",
   "devDependencies": {
     "typescript": "^7.0.2"
+=======
+  "dependencies": {
+    "@nestjs/schematics": "^12.0.17"
+>>>>>>> origin/FEATURE-2026-02-10-NestJS
   }
 }
